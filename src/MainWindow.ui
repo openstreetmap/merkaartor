@@ -2078,7 +2078,7 @@
   </action>
   <action name="exportGDALAction">
    <property name="text">
-    <string>GDAL SQLite/SpatiLite</string>
+    <string>GDAL SQLite/SpatiaLite</string>
    </property>
    <property name="shortcut">
     <string notr="true"/>

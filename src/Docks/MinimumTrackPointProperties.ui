@@ -55,7 +55,7 @@
      <item row="0" column="1">
       <widget class="QLabel" name="Id">
        <property name="text">
-        <string>xxx</string>
+        <string notr="true"/>
        </property>
       </widget>
      </item>

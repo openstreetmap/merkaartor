@@ -1546,7 +1546,7 @@ void MainWindow::on_fileImportGDALAction_triggered() {
     if (QMessageBox::warning(this,
         MainWindow::tr("GDAL import warning"),
         MainWindow::tr(
-            "You are about to import file(s) using GDAL. This feature is rather experimental, and may or may NOT work, possibly causing a crash. Make sure you won't loose any data in case it doesn't work out.\n"
+            "You are about to import file(s) using GDAL. This feature is rather experimental, and may or may NOT work, possibly causing a crash. Make sure you won't lose any data in case it doesn't work out.\n"
             "Please do report bugs in case of a crash, but don't be surprised about it.\n"
             "\n"
             "Continue with import?\n"
